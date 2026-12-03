@@ -6,6 +6,9 @@ description: "Connect FluentBoards to Cloudflare R2 storage. Get your account ID
 
 FluentBoards integrates with Cloudflare R2, helps you to store your media files and manage storage more efficiently right from your WordPress site.
 
+> [!Note]
+> **Media Storage** is available in FluentBoards Pro.
+
 In this guide, we’ll walk you through everything you need to do. You’ll learn how to create and configure an R2 bucket, generate API tokens, and set up the plugin settings inside your WordPress site.
 
 Follow these simple step by step process to connect Cloudflare R2 with your FluentBoards.

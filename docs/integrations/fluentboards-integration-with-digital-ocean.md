@@ -6,6 +6,9 @@ description: "Connect FluentBoards to DigitalOcean cloud storage for media and a
 
 DigitalOcean is a reliable cloud storage solution perfect for hosting media, managing backups, and building applications with its scalable and secure infrastructure.
 
+> [!Note]
+> **Media Storage** is available in FluentBoards Pro.
+
 Integrating FluentBoards with DigitalOcean Spaces allows you to directly connect with your cloud storage, enabling seamless data management and efficient file storage for your projects.
 
 In this article, we will guide you through the step-by-step process of connecting your FluentBoards with DigitalOcean.

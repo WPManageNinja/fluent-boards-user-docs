@@ -6,6 +6,9 @@ description: "Connect FluentBoards to Backblaze cloud storage for your task atta
 
 Backblaze is a cloud storage solution designed for media hosting, data backups, and building applications using S3-compatible APIs. It offers a secure and convenient way to store and access your data, making backup management seamless.
 
+> [!Note]
+> **Media Storage** is available in FluentBoards Pro.
+
 By integrating FluentBoards with Backblaze B2 Cloud Storage, you can directly interact with your cloud storage and efficiently store your attached data.
 
 In this article, we’ll guide you through the process of integrating your FluentBoards with Backblaze B2 Cloud Storage.
