@@ -6,6 +6,9 @@ description: "Connect FluentBoards to Amazon S3 to store task attachments in the
 
 FluentBoards integrates with Amazon S3 so you can store your media files in Amazon's cloud storage instead of keeping them on your WordPress site.
 
+> [!Note]
+> **Media Storage** is available in FluentBoards Pro.
+
 This guide walks you through setting up **Amazon S3** with FluentBoards, including creating an S3 bucket, generating the required access credentials, and connecting everything from your FluentBoards settings.
 
 ## Get the Amazon S3 account Credentials
