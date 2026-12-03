@@ -6,6 +6,9 @@ description: "Migrate from Trello to FluentBoards. Export your Trello board as a
 
 Moving your boards from **Trello** to **FluentBoards** is simple. You can export a Trello board as a JSON file and import it directly into FluentBoards, or connect your Trello account with an API Key and Token to import a board directly, without exporting anything first.
 
+> [!Note]
+> Importing from Trello needs FluentBoards Pro.
+
 This guide walks you through both methods of importing your Trello boards into FluentBoards.
 
 <VideoEmbed id="99VfIHTnYj0" />

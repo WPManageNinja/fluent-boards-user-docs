@@ -6,6 +6,9 @@ description: "Send real-time FluentBoards data to Slack, Discord, Zapier, Make, 
 
 The Outgoing Webhooks feature in Fluent Boards provides a powerful way to connect your project management workflow with thousands of other applications and services. By using webhooks, you can send real-time data from your boards to external platforms, enabling automation and integration.
 
+> [!Note]
+> **Outgoing Webhooks** are available in FluentBoards Pro.
+
 This guide will provide a detailed overview of how to configure and manage Outgoing Webhooks within Fluent Boards.
 
 **Common Use Cases:**

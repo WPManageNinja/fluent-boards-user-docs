@@ -66,7 +66,7 @@ In Fluent CRM you will get some Automation based on your Board and Task changes.
 Under the **FluentBoards** section of your automation funnel, you'll find two actions:
 
 - **Create Task:** Set this action to create a new task in your FluentBoards.
-- **Create Board from Template:** Set this action to create a brand new board directly from one of your existing board templates.
+- **Create Board from Template:** Set this action to create a brand new board directly from one of your existing board templates. This needs FluentBoards Pro.
 
 ![fluentboards automation actions](../public/images/integrations/fluentboards-integration-with-fluentcrm/Create-Task-scaled-6.webp)
 

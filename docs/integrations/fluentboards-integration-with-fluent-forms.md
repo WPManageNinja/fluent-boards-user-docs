@@ -42,7 +42,7 @@ Now here you need to configure your **FluentBoards Integration Feed** to add a T
 
 **H. FluentCRM:** Check **Create FluentCRM Contact** to automatically create a new contact in FluentCRM if the submitter's email does not already exist in your contact list.
 
-**I. Files/Attachments:** Check **Map Files/Attachments to Task** to automatically link uploaded files with the corresponding task during form submission.
+**I. Files/Attachments:** Check **Map Files/Attachments to Task** to automatically link uploaded files with the corresponding task during form submission. This needs FluentBoards Pro.
 
 **J. Conditional Logics:** Check **Enable conditional logic** to run this integration only when certain conditions are met based on the form submission values.
 

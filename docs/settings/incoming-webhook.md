@@ -6,6 +6,9 @@ description: "Create FluentBoards tasks automatically from any third-party platf
 
 Webhooks allow you to receive data from third parties without writing code or running a server. FluentBoards provides an incoming webhook feature that enables you to create new tasks on your boards.
 
+> [!Note]
+> **Incoming Webhooks** are available in FluentBoards Pro.
+
 With this feature, you can assign tasks, add labels, set dates, and use other functionalities to complete your tasks. Additionally, you can associate CRM contacts with tasks, streamlining your workflow and ensuring all relevant information is integrated.
 
 This guideline will show you how to add tasks using the webhook feature in just a few simple steps.
