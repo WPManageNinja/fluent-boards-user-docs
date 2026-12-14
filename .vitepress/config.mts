@@ -295,6 +295,7 @@ export default defineConfig({
           { text: 'Fluent Forms', link: '/fluentboards-integration-with-fluent-forms' },
           { text: 'FluentCRM', link: '/fluentboards-integration-with-fluentcrm' },
           { text: 'FluentSupport', link: '/fluentboards-integration-with-fluentsupport' },
+          { text: 'FluentBooking', link: '/fluentboards-integration-with-fluentbooking' },
           { text: 'Incoming Webhooks', link: '/incoming-webhook' },
           { text: 'Outgoing Webhooks', link: '/outgoing-webhooks' }
         ]
