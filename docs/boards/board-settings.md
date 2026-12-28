@@ -61,9 +61,14 @@ The **Preview** section shows how your chosen background looks in **Light** and 
 
 ### Notification Settings
 
-From **Notification Settings**, you can control which email notifications you get for this specific board. Toggle **Same as Global Settings** on if you'd rather follow your account-wide preferences, or click **Go to Settings** to manage those directly.
+From **Notification Settings**, you can control which notifications you get for this specific board. A **Notifications** panel will open.
 
-Turn on **Enable All** to receive every notification, or toggle individual options like **Watch created tasks**, **Watch on commenting**, **Watch on assigning**, **Comment**, **Stage Changed**, **Assigned to a task**, **Dates**, **Task Archived**, and **Removed from a task**. Once you're done, click the **Save** button.
+The **Same as global settings** toggle makes this board follow your account-wide preferences. Turn it off to choose different settings for this board.
+
+- **Task Watching:** Choose when you start watching a task automatically, using **Watch created tasks**, **Watch on commenting**, and **Watch on assigning**.
+- **Notification Preferences:** Tick the events you want to hear about, such as **Comment**, **Mentions**, **Assigned to a task**, or **Stage Changed**.
+
+Once you're done, click the **Save** button.
 
 > [!Note]
 > For your account-wide email notification preferences, see the [Notification Settings](/notification-settings) guide.
@@ -72,7 +77,7 @@ Turn on **Enable All** to receive every notification, or toggle individual optio
 
 #### Mute Notification
 
-Use the **Mute Notifications** section at the top of the panel. Click the **Pause notifications** dropdown and choose how long to pause, such as **Until tomorrow** or **Until I turn it back on**. Your other boards keep notifying you as usual. Learn more in the [Pause Notifications](/notification-settings#pause-notifications) guide.
+Use the **Quiet this board** section at the top of the panel. Click the **Pause** button and choose how long to pause, such as **Until tomorrow** or **Until I turn it back on**. Your other boards keep notifying you as usual. Learn more in the [Pause Notifications](/notification-settings#pause-notifications) guide.
 
 ![pause board notifications](../public/images/boards/board-settings/pause-board-notifications-7.webp)
 
@@ -123,9 +128,13 @@ To change the sequence of your custom fields, simply go to the **Custom Fields**
 
 You can manage your board's members from here. In the **Board Members** search field, search for an existing WordPress user by **Name** or **Email**, then select them and click the **Add Member** button.
 
-Existing members are listed under **Members**, each with a dropdown so you can change their role to **Manager** or **Member**. Anyone with WordPress Admin access to your site is listed under **Also Has Access**, since Admins can view every board automatically.
+Existing members are listed under **Members**, each with a role dropdown. Open it to choose **Promote to Manager**, **Demote from Manager**, **Make Member**, or **Make Viewer**. The options depend on the member's current role.
+
+A **Viewer** can open the Board and read it, but can't make changes. **Make Viewer** is available in FluentBoards Pro. Anyone with WordPress Admin access to your site is listed under **Also Has Access**, since Admins can view every board automatically.
 
 ![board member](../public/images/boards/board-settings/board-member-10.webp)
+
+![make viewer](../public/images/boards/board-settings/make-viewer-27.webp)
 
 #### Invite Member
 

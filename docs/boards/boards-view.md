@@ -62,7 +62,7 @@ Once tasks are selected, a **Bulk Actions** dropdown menu will appear at the top
 
 Available bulk actions include:
 
-- **Move to Stage:** Move all selected tasks to a different stage.
+- **Move Tasks:** Move all selected tasks to a different Stage, or to a Stage on another Board.
 - **Archive Tasks:** Archive all selected tasks.
 - **Change Priority:** Change the priority level (e.g., High, Medium, Low) for all selected tasks.
 - **Assign Members:** Add or replace assignees for all selected tasks.
