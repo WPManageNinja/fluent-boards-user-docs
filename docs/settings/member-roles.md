@@ -36,4 +36,8 @@ By default, only a WordPress Administrator or Full Admin can create new boards. 
 
 **Members:** The roles mentioned above (WordPress Administrator, Full Admin, Admin/Manager) can add any WordPress user as a member to a board. Members have access only to the boards to which they are assigned. Members cannot delete or create boards. They can only manage board tasks and assign members to board tasks.
 
+**Viewer:** A Viewer has read-only access to a Board. They can see its tasks and comments, but can't create, edit, or comment. They can still manage their own notifications for that Board.
+
+To make someone a Viewer, open the Board's [Board Members](/board-settings#board-members) panel and choose **Make Viewer**. This needs FluentBoards Pro.
+
 This is how you can manage your member role.

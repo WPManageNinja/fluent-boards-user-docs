@@ -39,7 +39,7 @@ Click the **Provider** dropdown and select your preferred AI service. Available 
 - **Google Gemini**
 - **OpenRouter**
 
-Then, choose the specific **Model** for text generation from the dropdown menu, or leave it as **Auto / Default**.
+Then, choose the specific **Model** for text generation from the dropdown menu, or leave it as **Auto**.
 
 ![select ai provider and model](../public/images/settings/ai-model-setup/select-provider-model-2.webp)
 
@@ -85,8 +85,8 @@ With **Auto (OpenRouter)**, OpenRouter picks a model for each request based on y
 After entering your API Key or setting up WordPress AI:
 
 1. Scroll to the **Verify Connection** section.
-2. Click the **Test Connection** button.
-3. A success notification, **AI configuration saved successfully**, will confirm that your connection is live and working.
+2. Click the **Verify Connection** button.
+3. A success message, **Connection successful! Your API key is valid.**, confirms that your connection works.
 
 ![verify connection](../public/images/settings/ai-model-setup/verify-connection-5.webp)
 

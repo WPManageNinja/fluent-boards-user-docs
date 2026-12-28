@@ -82,6 +82,10 @@ Your description auto-saves as you type. Dedicated **Save** and **Cancel** butto
 
 ![description 01](../public/images/task-management/how-to-create-a-new-task/description-8.webp)
 
+Need the same text somewhere else? Move your mouse over the description and click the **Copy description** icon.
+
+![copy description](../public/images/task-management/how-to-create-a-new-task/copy-description-22.webp)
+
 Want a closer look at an image in your description? Simply click it and it opens in a full-size viewer where you can zoom in and out and rotate it. Press **Esc** to close it. This works on locked descriptions too, and images that are links still open as links.
 
 Simply click on the **AI** icon in the description toolbar to open the **AI Writing Assistant**. From here, you can ask it to write, improve, shorten, expand, format, or fix the grammar of your description, or give it a custom instruction of your own.
@@ -166,7 +170,9 @@ Enter a **Title** for your field, then choose its **Type**: **Text**, **Number**
 
 ### Task Comments and Activities
 
-Below, you'll find the **Activity** section for the task, redesigned for a cleaner look. Only board members have the ability to comment on tasks and reply to them. Select your comment text to format it with **Bold**, **Italic**, **Strikethrough**, **Code**, and **Link**, just like the description editor.
+Below, you'll find the **Activity** section for the task, redesigned for a cleaner look. Only board members have the ability to comment on tasks and reply to them. Select your comment text to open the formatting toolbar. From here, you can apply **Bold**, **Italic**, **Strikethrough**, **Code**, or **Link**. You can also add a **Quote**, **Bullet list**, **Numbered list**, or **Code block**.
+
+![comment formatting toolbar](../public/images/task-management/how-to-create-a-new-task/comment-toolbar-23.webp)
 
 ![activites](../public/images/task-management/how-to-create-a-new-task/activities-18.webp)
 

@@ -60,6 +60,8 @@ Once you set a schedule, a **Recurring Task** card appears in the task's details
 
 To change the schedule, click the **Manage** button on this card. The **Recurring Task** pop-up opens again. To end the schedule, click the **Stop Repeating** button.
 
+When a schedule creates a new task, the **Activity** feed records it. The original task shows **Created recurring task** with a link to the new one. The new task also links back to the original.
+
 ## Find Your Recurring Tasks
 
 Want to see only the tasks that repeat? Click the **Filter** icon at the top right of your board. Under **Task**, check the **Recurring** box. Your board now shows just your recurring tasks. Uncheck it to see everything again.
