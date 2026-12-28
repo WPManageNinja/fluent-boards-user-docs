@@ -1,5 +1,5 @@
 ---
-description: "Connect an AI provider to FluentBoards. Enable AI, pick a model, configure OpenAI, Claude, or Gemini, verify the connection, and add instructions."
+description: "Connect an AI provider to FluentBoards. Enable AI, pick a model, configure OpenAI, Claude, Gemini, or OpenRouter, verify the connection, and add instructions."
 ---
 
 # AI Model Setup
@@ -37,6 +37,7 @@ Click the **Provider** dropdown and select your preferred AI service. Available 
 - **OpenAI**
 - **Anthropic Claude**
 - **Google Gemini**
+- **OpenRouter**
 
 Then, choose the specific **Model** for text generation from the dropdown menu, or leave it as **Auto / Default**.
 
@@ -66,6 +67,18 @@ If you select **OpenAI**, **Anthropic Claude**, or **Google Gemini** as your dir
 Your API key is shared securely across the Fluent suite.
 
 ![direct provider api key](../public/images/settings/ai-model-setup/direct-provider-api-key-4.webp)
+
+### OpenRouter (Direct API Key)
+
+OpenRouter is a service that gives you access to many AI models with a single API key (a private code that connects your account).
+
+1. Select **OpenRouter** from the **Provider** dropdown.
+2. Enter your OpenRouter key in the **API Key** field.
+3. Choose a model from the **Model** dropdown, or keep **Auto (OpenRouter)**.
+
+With **Auto (OpenRouter)**, OpenRouter picks a model for each request based on your prompt. The price depends on the model it picks.
+
+![openrouter provider](../public/images/settings/ai-model-setup/openrouter-provider-7.webp)
 
 ## Step 4: Verify Connection
 

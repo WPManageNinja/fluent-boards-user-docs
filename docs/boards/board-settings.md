@@ -49,12 +49,15 @@ In the **Board Activity** tab, you'll see a running log of key changes made to t
 
 The **Change Background** option allows you to change the background of the Board.
 
-- Click the thumbnail under **Image** to upload your own picture, or click the **Plus** icon to add a new one.
+- Under **Image**, click one of the five ready-made pictures to use it. These pictures are available in FluentBoards Pro.
+- To use your own picture, click the **Image** icon next to them and upload it.
 - Choose from the ready-made **Gradients** or **Color** swatches, or click the **Plus** icon next to either row to add a custom option.
 
 The **Preview** section shows how your chosen background looks in **Light** and **Dark** mode. Click **Reset To Default** if you'd like to go back to the original background.
 
 ![board background image set](../public/images/boards/board-settings/change-background-5.webp)
+
+![board background images](../public/images/boards/board-settings/change-background-26.webp)
 
 ### Notification Settings
 

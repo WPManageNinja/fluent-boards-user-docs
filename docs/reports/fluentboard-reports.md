@@ -10,7 +10,7 @@ In this guide, you'll learn how to access the Reports section, filter report dat
 
 ## Accessing Reports
 
-Go to the FluentBoards Dashboard and click on **Reports** from the top navbar. Here you will see a sidebar with **Overview**, **Tasks**, **Activity Reports**, and **Roadmap**.
+Go to the FluentBoards Dashboard and click on **Reports** from the top navbar. Here you will see a sidebar with **Overview**, **Tasks**, **Timesheet**, **Activity Reports**, and **Roadmap**. To learn about logged hours, see the [Timesheet Report](/timesheet-report) guide.
 
 For a full breakdown of the **Tasks** tab, check out the [Tasks Report](/task-report) guide. For a full breakdown of the **Activity Reports** tab, check out the [Activity Reports](/activity-report) guide.
 
